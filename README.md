@@ -51,7 +51,7 @@ Sınava hazırlanan öğrenciler tarihi çoğunlukla uzun konu anlatımları ve 
 
 ## Öğrendiklerim
 
-- Bir ders ürününde en zor kısım kod değil, içeriğin doğruluğu ve tutarlılığı. Bu yüzden her soruyu otomatik olarak şemaya, kaynağa ve kazanıma bağlayan bir doğrulama hattı kurdum; hassas konularda yeni içerik onaydan geçmeden yayına girmiyor.
+- En çok zamanı içeriğin doğruluğu ve tutarlılığı aldı. Bu yüzden her soruyu otomatik olarak şemaya, kaynağa ve kazanıma bağlayan bir doğrulama hattı kurdum; hassas konularda yeni içerik onaydan geçmeden yayına girmiyor.
 - Mobil öncelikli tasarım; oturumları kısaltmayı ve her ekranda tek bir göreve odaklanmayı gerektiriyor.
 - Oyunlaştırma öğrenmeyi desteklediği sürece işe yarıyor; puanlar ve seriler öğrenme hedefini gölgelememeli.
 
